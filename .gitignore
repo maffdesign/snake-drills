@@ -1,0 +1,21 @@
+# 1. 파이썬 실행 시 생성되는 캐시 파일
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 2. 가상환경
+venv/
+.venv/
+env/
+ENV/
+
+# 3. 운영체제에서 만드는 임시 파일
+.DS_Store
+Thumbs.db
+
+# 4. 에디터 설정
+.vscode/
+.idea/
+
+# 5. 환경 변수 파일
+.env
