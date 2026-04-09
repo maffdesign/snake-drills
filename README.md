@@ -1,4 +1,4 @@
-# 🐍 sanke-drills
+# 🐍 snake-drills
 
 파이썬과 AI 토이 프로젝트를 위한 기초 체력 단련 저장소입니다.
 
